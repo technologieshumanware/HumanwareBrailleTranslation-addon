@@ -192,7 +192,7 @@ def installBrailleTranslationLib():
 	res = env.Execute(
 		f'powershell -File installLib.ps1 '
 		f'-Library BrailleTranslationLib '
-		f'-Version 2.0.0.83 '
+		f'-Version 3.0.1.120 '
 		f'-NugetPath "{nuget}"'
 	)
 
